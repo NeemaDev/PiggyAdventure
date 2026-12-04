@@ -1,39 +1,36 @@
+using System;
 using UnityEngine;
 
 public class TreasureChestInteraction : MonoBehaviour, IInteractable
 {
     [SerializeField] private GameObject treasureLidOpen;
     [SerializeField] private GameObject treasureLidClosed;
+    [SerializeField] private GameObject goldenApple;
 
     public void Interact()
     {
         Debug.Log("Switching treasure lid states");
-        SetLidState(true, false);
+        SetVisibility(true, treasureLidOpen);
+        SetVisibility(false, treasureLidClosed);
+        SetVisibility(true, goldenApple);
     }
 
     private void Start()
     {
-        SetLidState(false, true);
+        SetVisibility(false, treasureLidOpen);
+        SetVisibility(true, treasureLidClosed);
+        SetVisibility(false, goldenApple);
     }
 
-    private void SetLidState(bool openLidActive, bool closedLidActive)
+    private void SetVisibility(bool state, GameObject gameObject)
     {
-        if (treasureLidClosed?.activeSelf != closedLidActive)
+        if (gameObject?.activeSelf != state)
         {
-            treasureLidClosed.SetActive(closedLidActive);
+            gameObject.SetActive(state);
         }
         else
         {
-            Debug.Log("Could not change Closed Lid state. Reference is null or its already in the passed state");
-        }
-
-        if (treasureLidOpen?.activeSelf != openLidActive)
-        {
-            treasureLidOpen.SetActive(openLidActive);
-        }
-        else
-        {
-            Debug.Log("Could not change Open Lid state. Reference is null or its already in the passed state");
+            Debug.Log($"Could not change state of {gameObject.name}. Reference is null or its already in the passed state");
         }
     }
 
