@@ -19,7 +19,7 @@ public class PatrolState : IEnemyState
         if (_isWaiting)
         {
             _waitTimer -= Time.deltaTime;
-            if(_waitTimer <= 0f)
+            if (_waitTimer <= 0f)
             {
                 _currentTarget = (_currentTarget == enemy.DestinationPoint) ? enemy.Spawn : enemy.DestinationPoint;
                 _isWaiting = false;
@@ -29,15 +29,16 @@ public class PatrolState : IEnemyState
         }
 
         // Move towards the target point.
-        enemy.transform.position = Vector2.MoveTowards(enemy.transform.position, _currentTarget, enemy.Speed * Time.deltaTime);
+        Vector2 nextPosition = Vector2.MoveTowards(enemy.RigidBody.position, _currentTarget, enemy.Speed * Time.fixedDeltaTime);
+        enemy.RigidBody.MovePosition(nextPosition);
 
         // Check if arrived.
-        if(Vector2.Distance(enemy.transform.position, _currentTarget) < 0.05f)
+        if (Vector2.Distance(nextPosition, _currentTarget) < 0.05f)
         {
             _isWaiting = true;
             _waitTimer = _waitDuration;
         }
     }
 
-    public void Exit(EnemyPatrol enemy) {}
+    public void Exit(EnemyPatrol enemy) { }
 }

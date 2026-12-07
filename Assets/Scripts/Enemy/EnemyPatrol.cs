@@ -3,12 +3,14 @@ using UnityEngine;
 
 public class EnemyPatrol : MonoBehaviour
 {
+    private Rigidbody2D _rb;
     private List<Vector2> _directions = new List<Vector2>() { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
     private Vector2 _spawn;
     private Vector2 _turnAroundPoint;
     private EnemyStats _stats;
     private IEnemyState currentState;
 
+    public Rigidbody2D RigidBody => _rb;
     public LayerMask WallLayer;
     public Vector2 DestinationPoint => _turnAroundPoint;
     public Vector2 Spawn => _spawn;
@@ -17,6 +19,7 @@ public class EnemyPatrol : MonoBehaviour
     private void Awake()
     {
         _stats = GetComponentInParent<EnemyStats>();
+        _rb = GetComponent<Rigidbody2D>();
     }
 
     private void Start()
@@ -27,7 +30,7 @@ public class EnemyPatrol : MonoBehaviour
         ChangeState(new PatrolState());
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
         currentState?.Execute(this);
     }
