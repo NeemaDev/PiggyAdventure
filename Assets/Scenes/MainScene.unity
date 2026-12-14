@@ -13350,6 +13350,7 @@ GameObject:
   - component: {fileID: 1550029535}
   - component: {fileID: 1550029541}
   - component: {fileID: 1550029542}
+  - component: {fileID: 1550029543}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -13514,8 +13515,8 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.4339623, g: 0.3145036, b: 0.2388157, a: 1}
+  m_Sprite: {fileID: -7399639032948561676, guid: b1481013c42d8b14688b0200844a5886, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -13581,6 +13582,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af51d0b22bcac1d449e24739c89df31a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMechanics
+--- !u!114 &1550029543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550029533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21c26d6066e366a4183df75068e8b83a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DirectionalVisuals
+  downSprite: {fileID: -7399639032948561676, guid: b1481013c42d8b14688b0200844a5886, type: 3}
+  upSprite: {fileID: 4580334112843132936, guid: 7d61e212e95a35c4682b28258508809c, type: 3}
+  leftSprite: {fileID: 3507842802544170110, guid: e52baf5d2a1aa9447bb49fe6a576b49e, type: 3}
+  rightSprite: {fileID: -3667226173055838907, guid: 463241a17c8091e4aa02a4da38092099, type: 3}
+  flipLeftForRight: 0
+  moveThreshold: 0.0001
 --- !u!1001 &1562875528
 PrefabInstance:
   m_ObjectHideFlags: 0
