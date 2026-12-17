@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - QuickSand
+  - Forest
+  - River
+  - Desert
+  - Castle
   layers:
   - Default
   - TransparentFX
