@@ -33,7 +33,6 @@ public class AmbienceTrigger : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             OnEntered?.Invoke(this);
-            Debug.Log($"Trigger Enter called for {this.name}. Event sent.");
         }
     }
 
@@ -42,7 +41,6 @@ public class AmbienceTrigger : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             OnExited?.Invoke(this);
-            Debug.Log($"Trigger Exit called for {this.name}. Event sent.");
         }
     }
 }

@@ -8,6 +8,7 @@ public class AmbienceManager : MonoBehaviour
     [SerializeField] private AudioSource topSource;
     [SerializeField] private Transform playerTransform;
     [SerializeField] private List<AmbienceTrigger> availableTransitionZones;
+    [SerializeField] private List<AudioClipData> clipSettings;
 
     private AmbienceTrigger activeTransitionZone;
 
@@ -22,6 +23,8 @@ public class AmbienceManager : MonoBehaviour
         {
             throw new Exception("Transitions zones are not set in ambience manager.");
         }
+
+        ApplyCurrentVolumes();
     }
 
     // Update is called once per frame
@@ -56,7 +59,6 @@ public class AmbienceManager : MonoBehaviour
 
     void HandleEntered(AmbienceTrigger triggerZone)
     {
-        Debug.Log($"Handle entered called for {triggerZone.name}.");
         activeTransitionZone = triggerZone;
 
         // If an already-playing clip belongs on the opposite side, swap the two sources so it keeps playing.
@@ -72,7 +74,6 @@ public class AmbienceManager : MonoBehaviour
 
     void HandleExited(AmbienceTrigger triggerZone)
     {
-        Debug.Log($"Handle exited called for {triggerZone.name}.");
         if (activeTransitionZone != triggerZone)
         {
             return;
@@ -83,12 +84,31 @@ public class AmbienceManager : MonoBehaviour
         AudioSource keepSource = exitedTop ? topSource : bottomSource;
         AudioSource stopSource = exitedTop ? bottomSource : topSource;
 
-        keepSource.volume = 1f;
+        keepSource.volume = GetMaxVolume(keepSource.clip);
         stopSource.Stop();
         stopSource.volume = 0f;
         stopSource.clip = null;
 
         activeTransitionZone = null;
+    }
+
+    private void ApplyCurrentVolumes()
+    {
+        if (activeTransitionZone != null)
+        {
+            UpdateVolumes();
+            return;
+        }
+
+        if (bottomSource != null && bottomSource.isPlaying)
+        {
+            bottomSource.volume = GetMaxVolume(bottomSource.clip);
+        }
+
+        if (topSource != null && topSource.isPlaying)
+        {
+            topSource.volume = GetMaxVolume(topSource.clip);
+        }
     }
 
     private void UpdateVolumes()
@@ -97,8 +117,8 @@ public class AmbienceManager : MonoBehaviour
 
         float blendFactor = Mathf.InverseLerp(starY, endY, playerTransform.position.y);
 
-        bottomSource.volume = 1f - blendFactor;
-        topSource.volume = blendFactor;
+        bottomSource.volume = (1f - blendFactor) * GetMaxVolume(bottomSource.clip);
+        topSource.volume = blendFactor * GetMaxVolume(topSource.clip);
     }
 
     private void EnsurePlaying(AudioSource source, AudioClip clip)
@@ -109,6 +129,12 @@ public class AmbienceManager : MonoBehaviour
             source.loop = true;
             source.Play();
         }
+    }
+
+    private float GetMaxVolume(AudioClip clip)
+    {
+        AudioClipData clipData = clipSettings.Find(data => data.Clip == clip);
+        return clipData?.MaxVolume ?? 1f;
     }
 
 }
