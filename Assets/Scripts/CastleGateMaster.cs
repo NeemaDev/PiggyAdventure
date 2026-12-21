@@ -4,6 +4,10 @@ using UnityEngine;
 
 public class CastleGateMaster : MonoBehaviour
 {
+    [SerializeField] private AudioClip clip;
+    [SerializeField] private AudioSource audioSource;
+    private bool isOpening;
+
     public GameObject gate;
 
     Dictionary<string, bool> buttonStates = new Dictionary<string, bool>()
@@ -11,22 +15,21 @@ public class CastleGateMaster : MonoBehaviour
         {"left", false},
         {"right", false}
     };
-    
+
     public void RegisterButtonPressed(string id, bool state)
     {
-        Debug.Log($"Event handler triggered with id: {id} and state {state}");
-
         if (buttonStates.ContainsKey(id))
         {
             buttonStates[id] = state;
         }
 
-        Debug.Log($"Left Button State: {buttonStates["left"]}");
-        Debug.Log($"Right Button State: {buttonStates["right"]}");
-
-        if(buttonStates.All(button => button.Value))
+        if (buttonStates.All(button => button.Value))
         {
-            OpenGate();
+            ChangeGateState(false);
+        }
+        else if (!gate.activeInHierarchy)
+        {
+            ChangeGateState(true);
         }
     }
 
@@ -37,14 +40,24 @@ public class CastleGateMaster : MonoBehaviour
 
     private void OnDisable()
     {
-        GateButton.OnButtonStateChanged -= RegisterButtonPressed;       
+        GateButton.OnButtonStateChanged -= RegisterButtonPressed;
     }
 
-    private void OpenGate()
+    private void ChangeGateState(bool gateIsActive)
     {
-        if(gate != null && gate.activeInHierarchy)
+        if (isOpening || gate == null && !gate.activeInHierarchy)
         {
-            gate.SetActive(false);
+            return;
         }
+
+        StartCoroutine(PlaySoundAndChangeGate(gateIsActive));
+    }
+
+    private System.Collections.IEnumerator PlaySoundAndChangeGate(bool gateIsActive)
+    {
+        audioSource.PlayOneShot(clip);
+        yield return new WaitForSeconds(clip.length);
+
+        gate.SetActive(gateIsActive);
     }
 }
