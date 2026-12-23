@@ -55,5 +55,8 @@ TagManager:
   - name: Foreground
     uniqueID: 3037726757
     locked: 0
+  - name: Effects
+    uniqueID: 3508315613
+    locked: 0
   m_RenderingLayers:
   - Default
