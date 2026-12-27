@@ -1,0 +1,5 @@
+:root {
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/Barlow-Regular.ttf?fileID=12800000&guid=f9ae3226527f3b7468d7014279f60715&type=3#Barlow-Regular");
+    color: rgb(158, 206, 223);
+    font-size: 32px;
+}

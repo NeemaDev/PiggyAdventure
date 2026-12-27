@@ -1,5 +1,4 @@
-using Unity.VisualScripting;
-using UnityEditor.Analytics;
+using System;
 using UnityEngine;
 
 public class PlayerMechanics : MonoBehaviour, IDrainable, IKillable
@@ -7,6 +6,17 @@ public class PlayerMechanics : MonoBehaviour, IDrainable, IKillable
     PlayerStats stats;
 
     public Vector2 Position => transform.position;
+    public event Action<float> notifyBraveryUpdate;
+
+    private void Awake()
+    {
+        stats = GetComponentInParent<PlayerStats>();
+
+        if (stats == null)
+        {
+            throw new System.NullReferenceException("No player stats found.");
+        }
+    }
 
     public void Die()
     {
@@ -21,7 +31,8 @@ public class PlayerMechanics : MonoBehaviour, IDrainable, IKillable
         if (stats != null && !stats.isGodMode)
         {
             stats.bravery -= amount;
-            Debug.Log($"Bravery drained by {amount}. New Bravery: {stats.bravery}");
+
+            UpdateUi();
 
             if (stats.bravery <= 0)
             {
@@ -36,18 +47,14 @@ public class PlayerMechanics : MonoBehaviour, IDrainable, IKillable
         if (stats != null && stats.bravery < stats.maxBravery)
         {
             stats.bravery = Mathf.Min(stats.bravery + amount, stats.maxBravery);
-            Debug.Log($"Bravery restored by {amount}. New Bravery: {stats.bravery}");
+
+            UpdateUi();
         }
     }
 
-    private void Awake()
+    private void UpdateUi()
     {
-        stats = GetComponentInParent<PlayerStats>();
-
-        if (stats == null)
-        {
-            throw new System.NullReferenceException("No player stats found.");
-        }
+        float normalizedBravery = stats.maxBravery > 0 ? Mathf.Clamp01(stats.bravery / stats.maxBravery) : 0f;
+        notifyBraveryUpdate?.Invoke(normalizedBravery);
     }
-
 }
