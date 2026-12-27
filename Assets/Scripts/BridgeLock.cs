@@ -4,6 +4,7 @@ using UnityEngine;
 public class BridgeLock : MonoBehaviour, IInteractable
 {
     public GameObject Bridge;
+    public event Action bridgeActive;
 
     public void Interact()
     {
@@ -15,6 +16,8 @@ public class BridgeLock : MonoBehaviour, IInteractable
         if (Bridge != null)
         {
             Bridge.SetActive(true);
+            Debug.Log("Invoking bridge active;");
+            bridgeActive?.Invoke();
         }
         else
         {
@@ -22,7 +25,7 @@ public class BridgeLock : MonoBehaviour, IInteractable
         }
 
         var parent = transform.parent.gameObject;
-        if(parent != null)
+        if (parent != null)
         {
             Destroy(parent);
         }
