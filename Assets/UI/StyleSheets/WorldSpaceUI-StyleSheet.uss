@@ -1,0 +1,22 @@
+:root {
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/Caveat-Regular.ttf?fileID=12800000&guid=4167da21efd6cf74485dc90be0ba77f6&type=3#Caveat-Regular");
+    color: rgb(144, 188, 203);
+}
+
+.hint-container {
+    padding-top: 12px;
+    padding-right: 12px;
+    padding-bottom: 12px;
+    padding-left: 12px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    align-items: center;
+}
+
+.hint-label {
+    font-size: 24px;
+    -unity-text-align: middle-center;
+}

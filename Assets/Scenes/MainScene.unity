@@ -369,7 +369,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8085327692165311298, guid: f718f7df16de6904c8d0500c16ea1e0b, type: 3}
@@ -613,7 +613,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7265813586516431896, guid: ab1300bf9872da3469a09af767f46f96, type: 3}
@@ -818,7 +818,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1114875934020400107, guid: c5344934af885e941a1d641b4b27c44b, type: 3}
@@ -955,7 +955,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 413076167866024306, guid: 7449c0c96b210a146aaca89c52a39623, type: 3}
@@ -1046,7 +1046,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5408367337228497635, guid: 3c950fae9cc68ed4abd2d4f5a6212177, type: 3}
@@ -1706,7 +1706,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -1797,7 +1797,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -2009,7 +2009,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5408367337228497635, guid: 3c950fae9cc68ed4abd2d4f5a6212177, type: 3}
@@ -2373,7 +2373,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3092963877747188202, guid: b744f0509d4f22246a5be57276fefbba, type: 3}
@@ -2464,7 +2464,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -2477,6 +2477,39 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &189449862
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 189449863}
+  m_Layer: 0
+  m_Name: WorldUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &189449863
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189449862}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1624749812}
+  - {fileID: 1574427639}
+  m_Father: {fileID: 926968168}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &191658033
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2726,7 +2759,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5408367337228497635, guid: 3c950fae9cc68ed4abd2d4f5a6212177, type: 3}
@@ -2899,7 +2932,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -2990,7 +3023,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5111657830787744642, guid: b583a4be5e2f1d846be2d2018982ba85, type: 3}
@@ -3081,7 +3114,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5111657830787744642, guid: b583a4be5e2f1d846be2d2018982ba85, type: 3}
@@ -3322,7 +3355,7 @@ VFXRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -786651683
-  m_SortingLayer: 4
+  m_SortingLayer: -1
   m_SortingOrder: 1
   m_MaskInteraction: 0
 --- !u!2083052967 &281895704
@@ -3488,7 +3521,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -3659,7 +3692,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7635823329171349714, guid: 9c97d1227a50f2943bca81d7647ef9ab, type: 3}
@@ -4453,7 +4486,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4343254698057091304, guid: f9e0d129c1c92d7459b95b2b44b9ed31, type: 3}
@@ -4544,7 +4577,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4343254698057091304, guid: f9e0d129c1c92d7459b95b2b44b9ed31, type: 3}
@@ -4692,7 +4725,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -5122,7 +5155,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -5290,7 +5323,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3418479061582833234, guid: 74327e0a60da3984783ede801c76067e, type: 3}
@@ -5906,7 +5939,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -6258,7 +6291,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
@@ -6423,7 +6456,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7501639929579963326, guid: 25df93407323b2e49b8cd5e5a8d39e4b, type: 3}
@@ -6597,7 +6630,7 @@ VFXRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -786651683
-  m_SortingLayer: 4
+  m_SortingLayer: -1
   m_SortingOrder: 1
   m_MaskInteraction: 0
 --- !u!2083052967 &624355245
@@ -6987,7 +7020,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2213528440743952749, guid: cea960eaebce05d4aa4422025d1b1ae5, type: 3}
@@ -7213,7 +7246,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7501639929579963326, guid: 25df93407323b2e49b8cd5e5a8d39e4b, type: 3}
@@ -7382,7 +7415,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -7606,7 +7639,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 373725283
-  m_SortingLayer: 1
+  m_SortingLayer: -4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7892768774770366464, guid: 30482be8fcc4fc143a18c449645b377f, type: 3}
@@ -7698,7 +7731,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5691711063591796019, guid: 4a73e2161a79d384a9b02209a68003f3, type: 3}
@@ -8177,7 +8210,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -8268,7 +8301,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
@@ -8704,7 +8737,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5408367337228497635, guid: 3c950fae9cc68ed4abd2d4f5a6212177, type: 3}
@@ -9155,7 +9188,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8085327692165311298, guid: f718f7df16de6904c8d0500c16ea1e0b, type: 3}
@@ -9390,7 +9423,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -9434,6 +9467,7 @@ Transform:
   m_Children:
   - {fileID: 1293927716}
   - {fileID: 1102901219}
+  - {fileID: 189449863}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &933012230
@@ -9592,7 +9626,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7600143905868896182, guid: a9bb26046c5179942892bd4d03143a80, type: 3}
@@ -9762,7 +9796,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5094928634115107966, guid: 7d0b498b73eea8446a44d8d3b9daae7b, type: 3}
@@ -10187,7 +10221,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5408367337228497635, guid: 3c950fae9cc68ed4abd2d4f5a6212177, type: 3}
@@ -10314,7 +10348,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
@@ -10572,7 +10606,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 920616873927369936, guid: 4b15123c645de1f45863c4c9faf7f1a7, type: 3}
@@ -10819,7 +10853,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7203330341990168951, guid: b3c8660abf00c864f81f21d3cdadc953, type: 3}
@@ -11159,7 +11193,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
@@ -11484,7 +11518,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6358272368935152979, guid: 8e1d8419e64be8448a950d0ec7b99bf4, type: 3}
@@ -11718,7 +11752,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8344800583395271400, guid: b79d1df2964a9584e8fd86b6b1a5aa43, type: 3}
@@ -11809,7 +11843,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4343254698057091304, guid: f9e0d129c1c92d7459b95b2b44b9ed31, type: 3}
@@ -12264,7 +12298,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -12597,7 +12631,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7478223138778750745, guid: 343038b6ca1746449bcf233314880aec, type: 3}
@@ -12766,7 +12800,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
@@ -13075,7 +13109,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6945316620055946503, guid: 9c68624cc431344448634b96500d9ba1, type: 3}
@@ -13228,7 +13262,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 373725283
-  m_SortingLayer: 1
+  m_SortingLayer: -4
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 133555269843246620, guid: 9b5ce5a7718a5b9408d0978ef14f8ede, type: 3}
@@ -13319,7 +13353,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4033449359559951862, guid: 4ea101f825a193a4b9acb3982aa56e7a, type: 3}
@@ -13488,7 +13522,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 373725283
-  m_SortingLayer: 1
+  m_SortingLayer: -4
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3764528994535880128, guid: d8867af9faeace048909f50d42da5f79, type: 3}
@@ -13661,7 +13695,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5912380728350175206, guid: 94746ea96c3190f40906f40c31258783, type: 3}
@@ -14459,7 +14493,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7478223138778750745, guid: 343038b6ca1746449bcf233314880aec, type: 3}
@@ -14550,7 +14584,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
@@ -14766,7 +14800,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4343254698057091304, guid: f9e0d129c1c92d7459b95b2b44b9ed31, type: 3}
@@ -14939,7 +14973,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7501639929579963326, guid: 25df93407323b2e49b8cd5e5a8d39e4b, type: 3}
@@ -15032,7 +15066,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6786229619929412687, guid: 4d571161e25b5d9459a4a912468314aa, type: 3}
@@ -15225,7 +15259,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7399639032948561676, guid: b1481013c42d8b14688b0200844a5886, type: 3}
@@ -15477,7 +15511,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5111657830787744642, guid: b583a4be5e2f1d846be2d2018982ba85, type: 3}
@@ -15490,6 +15524,61 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1574427638
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1574427639}
+  - component: {fileID: 1574427640}
+  m_Layer: 0
+  m_Name: GateHint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1574427639
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1574427638}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 189449863}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1574427640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1574427638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: 17c1581f88e88ba418a84f427c97709d, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 74de6fb4cbe2e4c4896b58f60bc0bc8d, type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 400
+  m_WorldSpaceHeight: 200
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
 --- !u!1 &1584513470
 GameObject:
   m_ObjectHideFlags: 0
@@ -15568,7 +15657,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 373725283
-  m_SortingLayer: 1
+  m_SortingLayer: -4
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -182138846177912947, guid: ba439f2131b4777479b7440f17387aa5, type: 3}
@@ -15706,7 +15795,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -16113,7 +16202,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4343254698057091304, guid: f9e0d129c1c92d7459b95b2b44b9ed31, type: 3}
@@ -16188,6 +16277,61 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4443400183373972885, guid: 000d5700afa72634ba7fbbe6b82b611e, type: 3}
   m_PrefabInstance: {fileID: 1620316425}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1624749811
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1624749812}
+  - component: {fileID: 1624749813}
+  m_Layer: 5
+  m_Name: StartHint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1624749812
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1624749811}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.05, y: -9.56, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 189449863}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1624749813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1624749811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: 17c1581f88e88ba418a84f427c97709d, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 74de6fb4cbe2e4c4896b58f60bc0bc8d, type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 200
+  m_WorldSpaceHeight: 50
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
 --- !u!1001 &1648314850
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16431,7 +16575,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5094928634115107966, guid: 7d0b498b73eea8446a44d8d3b9daae7b, type: 3}
@@ -16602,7 +16746,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3373450029437193678, guid: a90b259e530556b4284f21ecb943eeaa, type: 3}
@@ -17163,7 +17307,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4971336308994128373, guid: fd36dc85f21ef9b41b37e4855e8e07d0, type: 3}
@@ -17729,7 +17873,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1436026133452651582, guid: 76e6d23f2ef49724c9e21d3f984593ed, type: 3}
@@ -18066,7 +18210,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5094928634115107966, guid: 7d0b498b73eea8446a44d8d3b9daae7b, type: 3}
@@ -18312,7 +18456,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -18450,7 +18594,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1257240539
-  m_SortingLayer: 3
+  m_SortingLayer: -2
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -18762,7 +18906,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5111657830787744642, guid: b583a4be5e2f1d846be2d2018982ba85, type: 3}
@@ -18853,7 +18997,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -18945,7 +19089,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2955988494459632726, guid: 209e219266c8637439d8e1e4de3db119, type: 3}
@@ -19325,7 +19469,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7501639929579963326, guid: 25df93407323b2e49b8cd5e5a8d39e4b, type: 3}
@@ -19617,7 +19761,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1694913177206695654, guid: b00c3bb719700ba47b0179c3d6c7f621, type: 3}
@@ -19805,7 +19949,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4948389973878150016, guid: f514bb1249a61964d9ca8f549b80cdc7, type: 3}
@@ -19901,7 +20045,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1764691485
-  m_SortingLayer: 2
+  m_SortingLayer: -3
   m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2856399752837391714, guid: fe7343a82304e714f8bdbea14834b86d, type: 3}
