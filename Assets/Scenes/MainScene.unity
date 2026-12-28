@@ -10630,6 +10630,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   bridgeLock: {fileID: 626676735}
+  castleGateMaster: {fileID: 1237728359}
 --- !u!1001 &1110545629
 PrefabInstance:
   m_ObjectHideFlags: 0

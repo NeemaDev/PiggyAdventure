@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -9,6 +10,7 @@ public class CastleGateMaster : MonoBehaviour
     private bool isOpening;
 
     public GameObject gate;
+    public event Action OnGateOpened;
 
     Dictionary<string, bool> buttonStates = new Dictionary<string, bool>()
     {
@@ -26,6 +28,7 @@ public class CastleGateMaster : MonoBehaviour
         if (buttonStates.All(button => button.Value))
         {
             ChangeGateState(false);
+            OnGateOpened?.Invoke();
         }
         else if (!gate.activeInHierarchy)
         {

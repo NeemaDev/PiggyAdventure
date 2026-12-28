@@ -1,10 +1,10 @@
 using System;
-using System.Xml.Serialization;
 using UnityEngine;
 
 public class TaskHandler : MonoBehaviour
 {
     [SerializeField] BridgeLock bridgeLock;
+    [SerializeField] CastleGateMaster castleGateMaster;
     private bool bridgeSolved = false;
     private bool desertSolved = false;
 
@@ -18,16 +18,24 @@ public class TaskHandler : MonoBehaviour
     private void OnEnable()
     {
         bridgeLock.bridgeActive += UpdateBridgeState;
+        castleGateMaster.OnGateOpened += UpdateGateState;
     }
 
     private void OnDisable()
     {
         bridgeLock.bridgeActive -= UpdateCurrentTask;
+        castleGateMaster.OnGateOpened -= UpdateGateState;
     }
 
     private void UpdateBridgeState()
     {
         bridgeSolved = true;
+        UpdateCurrentTask();
+    }
+
+    private void UpdateGateState()
+    {
+        desertSolved = true;
         UpdateCurrentTask();
     }
 
