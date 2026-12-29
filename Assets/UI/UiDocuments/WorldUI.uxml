@@ -1,6 +1,6 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/StyleSheets/WorldSpaceUI-StyleSheet.uss?fileID=7433441132597879392&amp;guid=011a58fc37b40f14081950bb4cab037e&amp;type=3#WorldSpaceUI-StyleSheet"/>
     <ui:VisualElement name="HintContainer" class="hint-container" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.7); width: 100%; height: 100%;">
-        <ui:Label text="Use WASD to move" name="HintLabel" class="hint-label"/>
+        <ui:Label text="Placeholder" name="HintLabel" class="hint-label"/>
     </ui:VisualElement>
 </ui:UXML>
