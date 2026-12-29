@@ -7,10 +7,14 @@ public class GateButton : MonoBehaviour
     [SerializeField] private string buttonId;
     [SerializeField] private Sprite inactiveSprite;
     [SerializeField] private Sprite activeSprite;
+    [SerializeField] private float triggerCooldown = 1f;
+
+    [Header("Sound Settings")]
     [SerializeField] private AudioClip activeClip;
     [SerializeField] private AudioClip inactiveClip;
 
     private bool state = false;
+    private float nextTriggerTime;
     private SpriteRenderer spriteRenderer;
     private AudioSource audioSource;
 
@@ -18,8 +22,9 @@ public class GateButton : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.GetComponent<PlayerController>() != null)
+        if (collision.GetComponent<PlayerController>() != null && Time.time > nextTriggerTime)
         {
+            nextTriggerTime = Time.time + triggerCooldown;
             state = !state;
             OnButtonStateChanged?.Invoke(buttonId, state);
 

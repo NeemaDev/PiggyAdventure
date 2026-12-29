@@ -5530,7 +5530,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -5, z: -10}
+  m_LocalPosition: {x: 0, y: 12.7, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11562,6 +11562,7 @@ MonoBehaviour:
   buttonId: left
   inactiveSprite: {fileID: -6358272368935152979, guid: 8e1d8419e64be8448a950d0ec7b99bf4, type: 3}
   activeSprite: {fileID: -2258937882369579264, guid: 609f2d501f9021c4eb750d0b69ca5b75, type: 3}
+  triggerCooldown: 2
   activeClip: {fileID: 8300000, guid: 57b0494b5ee8df74a922a9aefcebda5b, type: 3}
   inactiveClip: {fileID: 8300000, guid: d13b0f32cbf86f84197ef3e584d32b48, type: 3}
 --- !u!212 &1227589447
@@ -13810,6 +13811,7 @@ MonoBehaviour:
   buttonId: right
   inactiveSprite: {fileID: -5912380728350175206, guid: 94746ea96c3190f40906f40c31258783, type: 3}
   activeSprite: {fileID: -4264854762772820794, guid: 36ed5e9881be10749814567dec8d8df9, type: 3}
+  triggerCooldown: 2
   activeClip: {fileID: 8300000, guid: 57b0494b5ee8df74a922a9aefcebda5b, type: 3}
   inactiveClip: {fileID: 8300000, guid: d13b0f32cbf86f84197ef3e584d32b48, type: 3}
 --- !u!212 &1444835027
@@ -14291,7 +14293,7 @@ Transform:
   m_GameObject: {fileID: 1463179767}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -5, z: -10}
+  m_LocalPosition: {x: 0, y: 12.7, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15444,7 +15446,7 @@ Transform:
   m_GameObject: {fileID: 1550029533}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -5, z: 0}
+  m_LocalPosition: {x: 0, y: 12.7, z: 0}
   m_LocalScale: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
   m_ConstrainProportionsScale: 1
   m_Children:
