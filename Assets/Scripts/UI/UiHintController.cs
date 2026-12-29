@@ -4,11 +4,11 @@ using UnityEngine.UIElements;
 public class UiHintController : MonoBehaviour
 {
     [SerializeField] private string labelText;
+    [SerializeField] private HintTrigger hintTrigger;
 
     private VisualElement root;
     private Label hint;
 
-    public HintTrigger hintTrigger;
 
     private void OnEnable()
     {
