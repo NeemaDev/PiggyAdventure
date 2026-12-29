@@ -7,11 +7,17 @@ public class HintTrigger : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        OnTrigger.Invoke(true);
+        if (collision.CompareTag("Player"))
+        {
+            OnTrigger.Invoke(true);
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        OnTrigger.Invoke(false);
+        if (collision.CompareTag("Player"))
+        {
+            OnTrigger.Invoke(false);
+        }
     }
 }
