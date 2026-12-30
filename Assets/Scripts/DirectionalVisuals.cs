@@ -17,12 +17,14 @@ public class DirectionalVisuals : MonoBehaviour
     [Tooltip("Minimum movement per frame to count as moving.")]
     [SerializeField] private float moveThreshold = 0.0001f;
 
+    [Header("Inputs")]
+    [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] private Animator animator;
+
     private static readonly int MoveXHash = Animator.StringToHash("MoveX");
     private static readonly int MoveYHash = Animator.StringToHash("MoveY");
     private static readonly int IsMovingHash = Animator.StringToHash("IsMoving");
 
-    private SpriteRenderer spriteRenderer;
-    private Animator animator;
     private Vector3 lastPosition;
 
     public FacingDirection CurrentFacing { get; private set; } = FacingDirection.Down;
@@ -30,8 +32,16 @@ public class DirectionalVisuals : MonoBehaviour
 
     private void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
-        animator = GetComponent<Animator>();
+        if (spriteRenderer == null)
+        {
+            spriteRenderer = GetComponent<SpriteRenderer>();
+        }
+
+        if (animator == null)
+        {
+            animator = GetComponent<Animator>();
+        }
+
         lastPosition = transform.position;
         ApplyVisuals();
     }
@@ -45,7 +55,7 @@ public class DirectionalVisuals : MonoBehaviour
 
     private void UpdateDirection(Vector2 direction)
     {
-        IsMoving = direction.sqrMagnitude >= moveThreshold;
+        IsMoving = direction.sqrMagnitude >= moveThreshold * moveThreshold;
 
         if (IsMoving)
         {
@@ -78,6 +88,11 @@ public class DirectionalVisuals : MonoBehaviour
             animator.SetFloat(MoveXHash, facingVector.x);
             animator.SetFloat(MoveYHash, facingVector.y);
             animator.SetBool(IsMovingHash, IsMoving);
+            return;
+        }
+
+        if (spriteRenderer == null)
+        {
             return;
         }
 
