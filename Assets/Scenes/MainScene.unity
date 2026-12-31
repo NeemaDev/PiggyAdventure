@@ -2432,7 +2432,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: 4221223e94815834382c634bf1fe2df6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.68
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: 4221223e94815834382c634bf1fe2df6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15412,6 +15412,7 @@ GameObject:
   - component: {fileID: 1550029542}
   - component: {fileID: 1550029543}
   - component: {fileID: 1550029545}
+  - component: {fileID: 1550029546}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -15685,6 +15686,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DirectionalRigAnimator
   frontAnimator: {fileID: 1159890322}
   movementTracker: {fileID: 1550029543}
+--- !u!210 &1550029546
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550029533}
+  m_Enabled: 1
+  m_SortingLayerID: 1764691485
+  m_SortingLayer: -3
+  m_SortingOrder: 1
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1001 &1562875528
 PrefabInstance:
   m_ObjectHideFlags: 0
