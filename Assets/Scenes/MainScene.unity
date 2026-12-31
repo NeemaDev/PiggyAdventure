@@ -15404,13 +15404,14 @@ GameObject:
   - component: {fileID: 1550029538}
   - component: {fileID: 1550029537}
   - component: {fileID: 1550029536}
+  - component: {fileID: 1550029544}
   - component: {fileID: 1550029534}
   - component: {fileID: 1550029540}
   - component: {fileID: 1550029535}
   - component: {fileID: 1550029541}
   - component: {fileID: 1550029542}
   - component: {fileID: 1550029543}
-  - component: {fileID: 1550029544}
+  - component: {fileID: 1550029545}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -15662,7 +15663,6 @@ MonoBehaviour:
   flipLeftForRight: 0
   moveThreshold: 0.0001
   spriteRenderer: {fileID: 1550029538}
-  animator: {fileID: 1159890322}
 --- !u!81 &1550029544
 AudioListener:
   m_ObjectHideFlags: 0
@@ -15671,6 +15671,20 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1550029533}
   m_Enabled: 1
+--- !u!114 &1550029545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550029533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a525c8d25449d846a49254f0f91d6d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DirectionalRigAnimator
+  frontAnimator: {fileID: 1159890322}
+  movementTracker: {fileID: 1550029543}
 --- !u!1001 &1562875528
 PrefabInstance:
   m_ObjectHideFlags: 0
