@@ -53,7 +53,6 @@ public class AmbienceManager : MonoBehaviour
         {
             trigger.OnEntered -= HandleEntered;
             trigger.OnExited -= HandleExited;
-            Debug.Log("Subscribed to trigger");
         }
     }
 
