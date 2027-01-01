@@ -4321,7 +4321,7 @@ GameObject:
   m_Component:
   - component: {fileID: 347480241}
   m_Layer: 0
-  m_Name: Level-FVX
+  m_Name: Level-VFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
