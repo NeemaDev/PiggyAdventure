@@ -19,7 +19,7 @@ public class DirectionalVisuals : MonoBehaviour
 
     private Vector3 lastPosition;
     private FacingDirection currentFacing = FacingDirection.Down;
-    private bool isMoving;
+    private bool isMoving = false;
 
     public event Action<bool, FacingDirection> OnVisualStateChanged;
 

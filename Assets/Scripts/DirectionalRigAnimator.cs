@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class DirectionalRigAnimator : MonoBehaviour
 {
-    private static readonly int moveXHash = Animator.StringToHash("MoveX");
-    private static readonly int moveYHash = Animator.StringToHash("MoveY");
-    private static readonly int isMovingHash = Animator.StringToHash("IsMoving");
+    private static readonly int isMovingHash = Animator.StringToHash("isMoving");
 
     [SerializeField] private Animator frontAnimator;
+    [SerializeField] private Animator backAnimator;
+    [SerializeField] private Animator sideAnimator;
     [SerializeField] private DirectionalVisuals movementTracker;
 
     private Animator activeAnimator;
@@ -24,13 +24,24 @@ public class DirectionalRigAnimator : MonoBehaviour
 
     private void ChangeVisuals(bool isMoving, FacingDirection direction)
     {
-        Debug.Log($"Received ismoving: {isMoving} and direction {direction}");
-        Vector2 facingVector = Vector2.down;
         Animator newAnimator = direction switch
         {
             FacingDirection.Down => frontAnimator,
+            FacingDirection.Up => backAnimator,
+            FacingDirection.Left => sideAnimator,
+            FacingDirection.Right => sideAnimator,
             _ => frontAnimator
         };
+
+        // If facing right, flip the gameobject.
+        if (direction == FacingDirection.Left || direction == FacingDirection.Right)
+        {
+            Transform newObjTransform = newAnimator.transform;
+            Vector3 scale = newObjTransform.localScale;
+            scale.x = Mathf.Abs(scale.x) * (direction == FacingDirection.Right ? -1f : 1f);
+
+            newObjTransform.localScale = scale;
+        }
 
         if (activeAnimator != newAnimator)
         {
@@ -44,7 +55,6 @@ public class DirectionalRigAnimator : MonoBehaviour
 
         }
 
-        activeAnimator.GetComponent<Animator>().SetBool(isMovingHash, isMoving);
-        //     animator.SetFloat(MoveXHash, facingVector.x);
+        activeAnimator.SetBool(isMovingHash, isMoving);
     }
 }
