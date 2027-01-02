@@ -7,9 +7,12 @@ public class CastleGateMaster : MonoBehaviour
 {
     [SerializeField] private AudioClip clip;
     [SerializeField] private AudioSource audioSource;
-    private bool isOpening;
+    [SerializeField] private Animator gateAnimator;
 
-    public GameObject gate;
+    private static readonly int openHash = Animator.StringToHash("open");
+    private static readonly int closeHash = Animator.StringToHash("close");
+    private bool isOpen;
+
     public event Action OnGateOpened;
 
     Dictionary<string, bool> buttonStates = new Dictionary<string, bool>()
@@ -17,24 +20,6 @@ public class CastleGateMaster : MonoBehaviour
         {"left", false},
         {"right", false}
     };
-
-    public void RegisterButtonPressed(string id, bool state)
-    {
-        if (buttonStates.ContainsKey(id))
-        {
-            buttonStates[id] = state;
-        }
-
-        if (buttonStates.All(button => button.Value))
-        {
-            ChangeGateState(false);
-            OnGateOpened?.Invoke();
-        }
-        else if (!gate.activeInHierarchy)
-        {
-            ChangeGateState(true);
-        }
-    }
 
     private void OnEnable()
     {
@@ -46,21 +31,49 @@ public class CastleGateMaster : MonoBehaviour
         GateButton.OnButtonStateChanged -= RegisterButtonPressed;
     }
 
-    private void ChangeGateState(bool gateIsActive)
+    public void RegisterButtonPressed(string id, bool state)
     {
-        if (isOpening || gate == null && !gate.activeInHierarchy)
+        if (buttonStates.ContainsKey(id))
         {
-            return;
+            buttonStates[id] = state;
         }
 
-        StartCoroutine(PlaySoundAndChangeGate(gateIsActive));
+        if (buttonStates.All(button => button.Value))
+        {
+            if (!isOpen)
+            {
+                isOpen = true;
+                ChangeGateState(true);
+                OnGateOpened?.Invoke();
+            }
+        }
+        else if (isOpen)
+        {
+            // Handle deactivating a button after gate was opened.
+            isOpen = false;
+            ChangeGateState(false);
+        }
     }
 
-    private System.Collections.IEnumerator PlaySoundAndChangeGate(bool gateIsActive)
+    private void ChangeGateState(bool gateIsOpen)
+    {
+        if (gateIsOpen)
+        {
+            gateAnimator.ResetTrigger(closeHash);
+            gateAnimator.SetTrigger(openHash);
+        }
+        else
+        {
+            gateAnimator.ResetTrigger(openHash);
+            gateAnimator.SetTrigger(closeHash);
+        }
+
+        StartCoroutine(PlaySoundAndChangeGate());
+    }
+
+    private System.Collections.IEnumerator PlaySoundAndChangeGate()
     {
         audioSource.PlayOneShot(clip);
         yield return new WaitForSeconds(clip.length);
-
-        gate.SetActive(gateIsActive);
     }
 }
